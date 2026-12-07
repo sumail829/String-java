@@ -1,6 +1,6 @@
 import java.util.*;
 
-class palindrome {
+class PalindromeString {
 
     static boolean isPalindrome(String str) {
 //        String reversed="";
