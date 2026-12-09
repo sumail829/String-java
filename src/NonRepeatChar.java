@@ -23,6 +23,7 @@ class NonRepeatCharacter{
 
     }
     public static void main(String[] args){
+
         nonRepeat("Samis");
     }
 }
