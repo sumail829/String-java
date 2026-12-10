@@ -30,6 +30,7 @@ class LargestRectangle {
 
                 int area = height * width;
 
+
                 maxArea = Math.max(maxArea, area);
             }
 
