@@ -17,8 +17,9 @@ class LongestSubString{
             int currentLength = i- left + 1;
             maxLength = Math.max(maxLength, currentLength);
 
-
+            System.out.print(set);
         }
+
         return maxLength;
     }
     public static void main(String[] args){
