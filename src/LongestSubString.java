@@ -14,10 +14,12 @@ class LongestSubString{
                 left++;
             }
             set.add(c);
+            System.out.println(set);
             int currentLength = i- left + 1;
+//            System.out.println(currentLength);
             maxLength = Math.max(maxLength, currentLength);
+//                System.out.println(maxLength);
 
-            System.out.print(set);
         }
 
         return maxLength;

@@ -11,7 +11,8 @@ class NonRepeatCharacter{
         }
         for (int i = 0; i < str.length(); i++) {
             char c = str.charAt(i);
-
+//            System.out.println(c);
+//            System.out.println(map);
             if (map.get(c) == 1) {
                 System.out.println(c);
                 return;
@@ -24,6 +25,6 @@ class NonRepeatCharacter{
     }
     public static void main(String[] args){
 
-        nonRepeat("Samis");
+        nonRepeat("saais");
     }
 }

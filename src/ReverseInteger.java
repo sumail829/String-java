@@ -22,3 +22,38 @@ class ReverseInteger{
        System.out.print( reverseInt(-123));
     }
 }
+
+
+class Sum{
+
+    static void twoSum(int[] arr,int target){
+        int n=arr.length;
+        int left=0;
+        int right=n-1;
+        while(left<right){
+            if((arr[left]+arr[right])==target){
+                System.out.println("Target found:"+arr[left]+"and"+arr[right]);
+                return;
+            }
+            if((arr[left]+arr[right]<target)){
+                left++;
+            }else{
+                right--;
+            }
+        }
+
+    }
+
+}
+
+
+
+
+//
+//        for(int i=0;i<n;i++){
+//            int need=target-arr[i];
+//            if(need ==arr[i]){
+//                int sum=need+arr[i];
+//            }
+//
+//        }

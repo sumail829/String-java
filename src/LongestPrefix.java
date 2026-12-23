@@ -15,7 +15,7 @@ class LongestPrefix{
             for(int j=1;j<words.length;j++){
 
                 if(i>=words[j].length() || words[j].charAt(i)!=c){   // here 0(f)>=4(flow) || f!=f (false) then  it goes out of loop i increases
-                    return first.substring(c,i);                  // when matched or true it returns first.subtring(0,2) if flower it will be fl
+                    return first.substring(0,i);                  // when matched or true it returns first.subtring(0,2) if flower it will be fl
                 }
             }
         }
